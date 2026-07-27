@@ -244,18 +244,18 @@ void Parser::parse() {
     char ch = peek();
 
     switch (ch) {
-    case '{': {
-        advance();
-        clear_whitespace();
-        handle_object();
-    } break;
-    case '[': {
-        advance();
-        clear_whitespace();
-        handle_array();
-    } break;
-    default:
-        std::exit(1);
+        case '{': {
+            advance();
+            clear_whitespace();
+            handle_object();
+        } break;
+        case '[': {
+            advance();
+            clear_whitespace();
+            handle_array();
+        } break;
+        default:
+            std::exit(1);
     }
 
     // there should only be whitespace and '\0' at the end of file
